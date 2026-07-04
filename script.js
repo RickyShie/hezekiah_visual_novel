@@ -9,7 +9,8 @@ monogatari.assets('scenes', {
 	'bg_8_wall': 'bg_8_wall.png',
 	'bg_9_sundial': 'bg_9_sundial.png',
 	'bg_10_throne_room': 'bg_10_throne_room.png',
-	'bg_11_treasury': 'bg_11_treasury.png'
+	'bg_11_treasury': 'bg_11_treasury.png',
+	'bg_12_prophet_warning_hezekiah': 'bg_12_prophet_warning_hezekiah.png'
 });
 
 monogatari.characters({
@@ -202,7 +203,7 @@ monogatari.script({
 	'Scene_4_Historical': [
 		'n ヒゼキヤは使者たちを喜んで迎え、宝物、武器、家にあるすべての物を見せました。彼が見せなかった物は一つもありませんでした。（列王紀下20:13、イザヤ書39:2）',
 		'n 歴代志下32章25節は、心の問題を説明しています。ヒゼキヤは受けた恵みにふさわしく報いず、その心が高ぶったのです。',
-		'show scene bg_10_throne_room with fadeIn',
+		'show scene bg_12_prophet_warning_hezekiah with fadeIn',
 		'i イザヤは、あの人々は何を見たのですか、とヒゼキヤに尋ねました。ヒゼキヤは、家にあるものをみな見せた、と答えました。（列王紀下20:14-15、イザヤ書39:3-4）',
 		'i イザヤは神の警告を伝えました。宮殿の宝物は、いつの日かバビロンへ運び去られる、という言葉でした。（列王紀下20:16-18、イザヤ書39:5-7）',
 		'n ヒゼキヤは多くの点で良い王でした。しかし、この最後の失敗は、私たちに大切な教訓を教えています。',
