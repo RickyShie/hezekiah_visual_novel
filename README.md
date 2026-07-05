@@ -4,7 +4,7 @@ A short educational visual novel about King Hezekiah, built with Monogatari v2.8
 
 ## Features
 
-- Japanese lesson text for 10-to-12-year-old students
+- Home language menu for English, Japanese, Simplified Chinese, and Traditional Chinese
 - Bible-check quiz branches between scenes
 - Blurred background art to avoid showing clear faces
 - Adjustable dialogue font size from 20pt to 100pt
